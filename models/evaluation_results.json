@@ -1,0 +1,112 @@
+{
+  "overall_accuracy": 100.0,
+  "class_accuracy": {
+    "freshapples": 100.0,
+    "freshbanana": 100.0,
+    "freshoranges": 100.0,
+    "rottenapples": 100.0,
+    "rottenbanana": 100.0,
+    "rottenoranges": 100.0
+  },
+  "confusion_matrix": [
+    [
+      395,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      381,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      388,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      601,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      530,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      403
+    ]
+  ],
+  "classification_report": {
+    "freshapples": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 395
+    },
+    "freshbanana": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 381
+    },
+    "freshoranges": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 388
+    },
+    "rottenapples": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 601
+    },
+    "rottenbanana": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 530
+    },
+    "rottenoranges": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 403
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2698
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2698
+    }
+  }
+}
